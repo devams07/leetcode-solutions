@@ -1,2 +1,14 @@
 # leetcode-solutions
 My Python solutions to LeetCode problems, covering Data Structures and Algorithms.
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Array
+|  |
+| ------- |
+| [0001-two-sum](https://github.com/devams07/leetcode-solutions/tree/master/0001-two-sum) |
+## Hash Table
+|  |
+| ------- |
+| [0001-two-sum](https://github.com/devams07/leetcode-solutions/tree/master/0001-two-sum) |
+<!---LeetCode Topics End-->
